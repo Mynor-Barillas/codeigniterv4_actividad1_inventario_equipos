@@ -1,0 +1,14 @@
+CRITICAL - 2025-08-06 14:28:13 --> ErrorException: Undefined array key "nombre_rol"
+[Method: GET, Route: usuarios]
+in APPPATH\Views\vista_usuarios.php on line 109.
+ 1 APPPATH\Views\vista_usuarios.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_rol"', 'C:\\xampp\\htdocs\\fs2025\\inventario_codeigniter\\app\\Views\\vista_usuarios.php', 109)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\fs2025\\inventario_codeigniter\\app\\Views\\vista_usuarios.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('vista_usuarios', [], true)
+ 5 APPPATH\Controllers\controlUsuarios.php(19): view('vista_usuarios', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\controlUsuarios->vistaUsuarios()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\controlUsuarios))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
